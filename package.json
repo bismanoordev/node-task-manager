@@ -1,0 +1,21 @@
+{
+  "name": "node-task-manager",
+  "version": "1.0.0",
+  "description": "Simple Node.js server demonstrating HTTP routes, events, CLI arguments, and nodemon.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js --port=3000"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "event-emitter",
+    "nodemon"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
